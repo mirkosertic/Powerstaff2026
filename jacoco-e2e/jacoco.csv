@@ -15,8 +15,8 @@ E2E-Test Coverage (Playwright),de.mirkosertic.powerstaff.profilesearch.query,Pro
 E2E-Test Coverage (Playwright),de.mirkosertic.powerstaff.profilesearch.query,LlmProjectContext,0,33,0,0,0,1,0,1,0,1
 E2E-Test Coverage (Playwright),de.mirkosertic.powerstaff.profilesearch.query,FreelancerBatchRow,27,0,0,0,1,0,1,0,1,0
 E2E-Test Coverage (Playwright),de.mirkosertic.powerstaff.profilesearch.query,ProfileSearchCriteria,173,32,2,0,10,2,11,2,10,2
-E2E-Test Coverage (Playwright),de.mirkosertic.powerstaff.profilesearch.query,ProfileSearchQueryService.new Record() {...},51,0,0,0,1,0,1,0,1,0
 E2E-Test Coverage (Playwright),de.mirkosertic.powerstaff.profilesearch.query,McpSearchException,5,0,0,0,2,0,1,0,1,0
+E2E-Test Coverage (Playwright),de.mirkosertic.powerstaff.profilesearch.query,ProfileSearchQueryService.new Record() {...},51,0,0,0,1,0,1,0,1,0
 E2E-Test Coverage (Playwright),de.mirkosertic.powerstaff.profilesearch.query,ProfileSearchQueryService.new Record() {...},18,0,0,0,1,0,1,0,1,0
 E2E-Test Coverage (Playwright),de.mirkosertic.powerstaff.profilesearch.query,ProfileSearchResult,0,39,0,0,0,1,0,1,0,1
 E2E-Test Coverage (Playwright),de.mirkosertic.powerstaff.profilesearch.query,ProfileSearchQueryService.new Record() {...},9,0,0,0,1,0,1,0,1,0
